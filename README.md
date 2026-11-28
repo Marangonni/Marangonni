@@ -21,11 +21,11 @@ Movido pela paixão por tecnologia e pelo compromisso de entregar sempre o meu m
 
 ### 📫 Onde me encontrar
 
-<div align="left">
-  <a href="https://www.linkedin.com/in/samuel-marangoni-936647432/" target="_blank">
-    <img src="https://shields.io" />
+<p align="left">
+  <a href="https://linkedin.com" target="_blank">
+    <img src="https://shields.io" alt="LinkedIn" />
   </a>
-  <a href="mailto:saamuelmarangoni@gmail.com">
-    <img src="https://shields.io" />
+  <a href="mailto:seu-email@gmail.com">
+    <img src="https://shields.io" alt="Gmail" />
   </a>
-</div>
+</p>
