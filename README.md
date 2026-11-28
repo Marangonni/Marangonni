@@ -21,6 +21,6 @@ Movido pela paixão por tecnologia e pelo compromisso de entregar sempre o meu m
 
 ### 📫 Onde me encontrar
 
-- 💼 **LinkedIn:** [://linkedin.com]www.linkedin.com/in/samuel-marangoni
+- 💼 **LinkedIn:** www.linkedin.com/in/samuel-marangoni
 - 📧 **E-mail:** [saamuelmarangoni@gmail.com](mailto:seu-email@gmail.com)
 
